@@ -23,6 +23,7 @@ Gegeben sei folgendes Raster:
     Spieltag 1: 1-10 2-9 3-8 4-7 5-6   
     Spieltag 2: 9-1 8-2 7-3 6-4 10-5    
     Spieltag 3: …   
-Im Raster wird jede Rasternummer durch die zugeordnete Mannschaft ersetzt und man erhält damit den Terminplan. Je nach Spieltag, der Anfangszeit des Heimvereins und der zugeordneten Woche im Rahmenterminplan wird noch der jeweilige Termin mit Uhrzeit bestimmt und der Terminplan ist bis auf Weiteres fertig. 
+Im Raster wird jede Rasternummer durch die zugeordnete Mannschaft ersetzt und man erhält damit den Terminplan. Je nach Spieltag, der Anfangszeit des Heimvereins und der zugeordneten Woche im Rahmenterminplan wird noch der jeweilige Termin mit Uhrzeit bestimmt und der Terminplan ist bis auf Weiteres fertig.   
+Bei dieser Art der Terminplanerstellung liegt das Geheimnis in der Art und Weise wie die Mannschaften zu den Rasternummern zugeordnet werden.
 
 ## Terminplanerstellung bei Vorliegen von Wechsel- und Zusammenwünschen
