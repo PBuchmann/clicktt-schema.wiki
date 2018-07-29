@@ -10,10 +10,19 @@ Ich möchte nun zuerst einmal grundlegend auf die möglichen Arten der Terminpla
 
 2. Spiele in regionalen Klassen, bei denen Fahrtstrecken kurz sind, werden in einigen Verbänden überwiegend an Wochentagen gespielt und dies sind genau die Regionen um die es in meinem Projekt geht.
 
-## Terminplanerstellung bei Vorliegen von Wechsel- und Zusammenwünschen
+## Verschiedene Arten der Terminplanerstellung
 
 Grundsätzlich gibt es bei der Terminplanerstellung folgende grundlegend unterschiedliche Ansätze:
 
 1. Jedes Spiel wird einzeln von einem zentralen Planer angelegt, so dass jede Mannschaft genau einmal pro Halbrunde gegen jede andere Mannschaft spielt. Jede Mannschaft hat in einer der beiden Begegnungen Heimrecht. Liegen Spieltage am Wochenende und sollen wegen großer Distanzen Doppelspiele und gegebenenfalls Koppelspiele genutzt werden, so können solche Nebenbedingungen im Rahmen einer individuellen Planung berücksichtigt werden. Ein automatischer Planer wie der Meinl-Generator muss in der Lage sein die vielen möglichen Kriterien individuell erfassbar zu machen und zu berücksichtigen.
 
 2. Dezentrale Planung durch eine "Crowd": Hierbei organisieren Klassenleiter pro Klasse einen Klassentag (idealerweise nacheinander gestaffelt), an dem die jeweiligen Mannschaftsführer physisch oder virtuell anwesend sind und den anderen Mannschaftsführern Vorschläge zu Terminen machen. Jeder Mannschaftführer erstellt nun eine Liste der für seine Mannschaft gefundenen Termine uns schickt sie dem Klassenleiter. Dieser prüft die Termine und erfasst sie einzeln in Click-tt.
+
+3. Erstellung der Terminpläne über Raster: Hierbei wird grundsätzlich davon ausgegangen, dass die Spiele eines Terminplans nach einem gewissen Schema namens Raster stattfinden. Jede Mannschaft erhält in einem solchen Schema eine Nummer und spielt im vorgegebenen Schema/Raster an Stelle der ihm zugeordneten Rasternummer:
+Gegeben sei folgendes Raster:    
+    Spieltag 1: 1-10 2-9 3-8 4-7 5-6   
+    Spieltag 2: 9-1 8-2 7-3 6-4 10-5    
+    Spieltag 3: …   
+Im Raster wird jede Rasternummer durch die zugeordnete Mannschaft ersetzt und man erhält damit den Terminplan. Je nach Spieltag, der Anfangszeit des Heimvereins und der zugeordneten Woche im Rahmenterminplan wird noch der jeweilige Termin mit Uhrzeit bestimmt und der Terminplan ist bis auf Weiteres fertig. 
+
+## Terminplanerstellung bei Vorliegen von Wechsel- und Zusammenwünschen
