@@ -6,9 +6,9 @@ Eine dieser fehlenden Funktionen ist eine bessere Unterstützung im Rahmen der T
 
 Ich möchte nun zuerst einmal grundlegend auf die möglichen Arten der Terminplan-Erstellung eingehen. Terminpläne von Tischtennisklassen in Deutschland unterscheiden sich in vielen Aspekten deutlich und müssen vielseitige Anforderungen erfüllen. Dabei ist die Distanz der Orte, in denen die Mannschaften angesiedelt sind, ein Hauptkriterium. 
 
-1. Ist die Distanz groß, dann werden Spiele vornehmlich am Wochenende durchgeführt. Dabei sind Doppelspieltage (zwei Spiele an einem Wochenende) oder sogar Koppelspiele (zwei Spiele an einem Tag) oft sinnvoll um Wege zu entfernt liegenden Orten möglichst zu optimieren. Zur Erstellung von Terminplänen solcher Klassen hat Click-tt ein Tool (Meinl-Generator) integriert. Außerdem haben sich Begegnungen am Wochenende in einigen Verbänden auch in niedrigen Klassen mir kürzeren Fahrtstrecken durchgesetzt.
+1. Ist die Distanz groß, dann werden Spiele vornehmlich am Wochenende durchgeführt. Dabei sind Doppelspieltage (zwei Spiele an einem Wochenende) oder sogar Koppelspiele (zwei Spiele an einem Tag) oft sinnvoll um Wege zu entfernt liegenden Orten möglichst zu optimieren. Zur Erstellung von Terminplänen solcher Klassen hat Click-tt ein Tool (Meinl-Generator) integriert. Außerdem haben sich Begegnungen am Wochenende in einigen Verbänden auch in niedrigen Klassen mit kürzeren Fahrtstrecken durchgesetzt.
 
-2. Spiele in regionalen Klassen, bei denen Fahrtstrecken kurz sind, werden in einigen Verbänden überwiegend an Wochentagen gespielt und dies sind genau die Regionen um die es in meinem Projekt geht.
+2. Spiele in regionalen Klassen, bei denen Fahrtstrecken kurz sind, werden in einigen Verbänden überwiegend an Wochentagen gespielt und dies sind genau die Regionen, um die es in meinem Projekt geht.
 
 ## Verschiedene Arten der Terminplanerstellung
 
@@ -24,6 +24,15 @@ Gegeben sei folgendes Raster:
     Spieltag 2: 9-1 8-2 7-3 6-4 10-5    
     Spieltag 3: …   
 Im Raster wird jede Rasternummer durch die zugeordnete Mannschaft ersetzt und man erhält damit den Terminplan. Je nach Spieltag, der Anfangszeit des Heimvereins und der zugeordneten Woche im Rahmenterminplan wird noch der jeweilige Termin mit Uhrzeit bestimmt und der Terminplan ist bis auf Weiteres fertig.   
-Bei dieser Art der Terminplanerstellung liegt das Geheimnis in der Art und Weise wie die Mannschaften zu den Rasternummern zugeordnet werden.
+Bei dieser Art der Terminplanerstellung liegt das Geheimnis in der Art und Weise wie die Mannschaften zu den Rasternummern zugeordnet werden. Ohne weitere Nebenbedingungen können die Rasternummern frei vergeben werden. 
+Je nach Anzahl der Mannschaften in einer Klasse muss ein unterschiedliches Raster vorliegen. Da es Raster nur mit gerader Rastergröße gibt, müssen Klassen mit ungerader Klassengröße immer das nächst größere gerade Raster verwenden. Dabei bleibt eine Rasternummer ohne Zuordnung zu einer Mannschaft und alle Gegner dieser Rasternummer bleiben spielfrei.
 
-## Terminplanerstellung bei Vorliegen von Wechsel- und Zusammenwünschen
+## Terminplanerstellung bei Vorliegen von Wünschen
+
+Oft geben die Vereine aber Wünsche vor, die bei der Planung beachtet werden sollen. So sollen Mannschaften entweder gleichzeitig ihre Heimspiele austragen oder im Wechsel. Solche Wünsche sind notwendig, wenn Hallenkapazitäten beschränkt sind und ideal ausgenutzt werden sollen. 
+
+Die Verbände schreiben zusätzlich vor, dass Begegnungen zwischen Mannschaften des selben Vereins am Anfang der jeweiligen Halbrunde ausgetragen werden sollen. Als Krönung eines guten Spielplans wäre es dann noch ideal, wenn Spitzenspiele oder Spiele, die den Abstieg entscheiden, am Ende der Halbrunde liegen würden.
+
+Unter den gegebenen Nebenbedingungen ist die Vergabe der Rasternummern nicht mehr trivial. Die Gründe:
+
+1)  
