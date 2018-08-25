@@ -20,8 +20,8 @@ Grundsätzlich gibt es bei der Terminplanerstellung folgende grundlegend untersc
 
 3. Erstellung der Terminpläne über Raster: Hierbei wird grundsätzlich davon ausgegangen, dass die Spiele eines Terminplans nach einem gewissen Schema namens Raster stattfinden. Jede Mannschaft erhält in einem solchen Schema eine Nummer und spielt im vorgegebenen Schema/Raster an Stelle der ihm zugeordneten Rasternummer:
 Gegeben sei folgendes Raster:    
-    Spieltag 1: 1-10 2-9 3-8 4-7 5-6   
-    Spieltag 2: 9-1 8-2 7-3 6-4 10-5    
+    Spieltag 1: (1-10) (2-9) (3-8) (4-7) (5-6)   
+    Spieltag 2: (9-1) (8-2) (7-3) (6-4) (10-5)    
     Spieltag 3: …   
 Im Raster wird jede Rasternummer durch die zugeordnete Mannschaft ersetzt und man erhält damit den Terminplan. Je nach Spieltag, der Anfangszeit des Heimvereins und der zugeordneten Woche im Rahmenterminplan wird noch der jeweilige Termin mit Uhrzeit bestimmt und der Terminplan ist bis auf Weiteres fertig.   
 Bei dieser Art der Terminplanerstellung liegt das Geheimnis in der Art und Weise wie die Mannschaften zu den Rasternummern zugeordnet werden. Ohne weitere Nebenbedingungen können die Rasternummern frei vergeben werden. 
@@ -31,8 +31,12 @@ Je nach Anzahl der Mannschaften in einer Klasse muss ein unterschiedliches Raste
 
 Oft geben die Vereine aber Wünsche vor, die bei der Planung beachtet werden sollen. So sollen Mannschaften entweder gleichzeitig ihre Heimspiele austragen oder im Wechsel. Solche Wünsche sind notwendig, wenn Hallenkapazitäten beschränkt sind und ideal ausgenutzt werden sollen. 
 
-Die Verbände schreiben zusätzlich vor, dass Begegnungen zwischen Mannschaften des selben Vereins am Anfang der jeweiligen Halbrunde ausgetragen werden sollen. Als Krönung eines guten Spielplans wäre es dann noch ideal, wenn Spitzenspiele oder Spiele, die den Abstieg entscheiden, am Ende der Halbrunde liegen würden.
+Die Verbände schreiben zusätzlich vor, dass Begegnungen zwischen Mannschaften des selben Vereins am Anfang der jeweiligen Halbrunde ausgetragen werden müssen. Als Krönung eines guten Spielplans wäre es dann noch ideal, wenn Spitzenspiele oder Spiele, die den Abstieg entscheiden, am Ende der Halbrunde liegen würden, so dass die Spannung möglichst lange aufrecht erhalten bleibt.
 
 Unter den gegebenen Nebenbedingungen ist die Vergabe der Rasternummern nicht mehr trivial. Die Gründe:
 
-1)  
+1) Rasternummern einer Klasse hängen gewöhnlich von Rasternummern anderer Klassen ab. Es entsteht ein Netz von Abhängigkeiten, dessen Struktur von der Zusammensetzung der Klassen und der Wünsche gewebt wird. Sollen Wünsche zwischen diesen Klassen harmonisiert werden, so wird eine Kommunikation zwischen den jeweiligen Terminplanerstellern notwendig. Üblicherweise werden verschiedene Klassen zuerst geplant und die resultierenden Nummern an die später planenden Klassen weiter gegeben.
+2) Wenn bei der Terminplanung einer Klasse bereits Rasternummern durch die Planung anderer Klassen fixiert sind, dann kann es passieren, dass mehrere Mannschaften dieselbe Rasternummer benötigen, damit die Wünsche erfüllt werden können. Da jede Rasternummer nur einmal vergeben werden kann, muss eine der Mannschaften mit einer suboptimalen Rasternummer auskommen. Meist gibt es jedoch Ausweich-Rasternummern, deren Vergabe zu nur wenigen Kollisionen führen. Eine solche Kollision bedeutet, dass in einer Halbrunde an einem Spieltag der Wunsch nicht erfüllt werden konnte. Da die Kollision sowohl in der Hinrunde als auch in der Rückrunde auftreten wird, müssen bei einer Kollision üblicherweise zwei Begegnungen separat terminiert werden um die Wünsche erfüllen zu können. Solche Probleme könnten jedoch vermieden werden, wenn die mögliche Kollision bei der vorherigen Vergabe der Rasternummern berücksichtigt worden wäre.
+3) Um Wechsel- oder Zusammen-Wünsche erfüllen zu können, gibt es in Abhängigkeit der Form der Raster Tabellen, mit deren Hilfe man 
+4) Idealerweise benutzen alle Unter-Regionen innerhalb einer Region dieselben Rahmenterminpläne. Es kann jedoch vorkommen, dass Unter-Regionen angepasste Rahmenterminpläne benötigen. 
+5) Ein ideales Vorgehen würde bedeuten, die Rasternummern nicht Klasse für Klasse sondern Verein für Verein vorzunehmen.
