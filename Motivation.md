@@ -43,8 +43,8 @@ Unter den gegebenen Nebenbedingungen ist die Vergabe der Rasternummern nicht meh
 
 Ein ideales Vorgehen würde bedeuten, die Rasternummern nicht Klasse für Klasse sondern Verein für Verein zu ermitteln. Die Vergabe von Rasternummern könnte maschinell und für eine komplette Region erfolgen, so dass die komplizierten manuellen Prozesse automatisiert werden könnten. Nach der Vergabe der Rasternummern blieben dann, je nach Automatisierungsgrad noch folgende Prozesse zu erledigen:
 
-*) Eintragen der Rasternummern in Click-tt und damit Erzeugen des Terminplans
-*) Ermitteln von Ausweichterminen für Termine, die an Sperrterminen der Vereine/Mannschaften liegen
+* Eintragen der Rasternummern in Click-tt und damit Erzeugen des Terminplans
+* Ermitteln von Ausweichterminen für Termine, die an Sperrterminen der Vereine/Mannschaften liegen
 
 Auch dies ist prinzipiell automatisierbar, kann aber wenn gewünscht noch im Zuständigkeitsbereich der Klassenleiter verbleiben. 
 
