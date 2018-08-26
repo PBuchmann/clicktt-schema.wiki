@@ -57,4 +57,4 @@ Ziel der ersten Projektphase ist, die Prozesse der einzelnen Verbände aufzunehm
 * Ist für Euch eine Automatisierung der Rasternummer-Vergabe vorstellbar?
 * Wie sehen Eure Schemata aus? Verwendet Ihr das Schollmeyer-Raster oder ein eigenes?
 
-[Zur Umfrage](<iframe src="https://docs.google.com/forms/d/e/1FAIpQLSc1V_lh3ezIDtSfxzmnsQRGlPu_vFQYoUJkd5WSqosvf_JeyQ/viewform?embedded=true" width="700" height="520" frameborder="0" marginheight="0" marginwidth="0">Wird geladen...</iframe>)
+[Zur Umfrage](https://docs.google.com/forms/d/e/1FAIpQLSc1V_lh3ezIDtSfxzmnsQRGlPu_vFQYoUJkd5WSqosvf_JeyQ/viewform)
