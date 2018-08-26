@@ -48,7 +48,9 @@ Ein ideales Vorgehen würde bedeuten, die Rasternummern nicht Klasse für Klasse
 
 Auch dies ist prinzipiell automatisierbar, kann aber wenn gewünscht noch im Zuständigkeitsbereich der Klassenleiter verbleiben. 
 
-Ziel der ersten Projektphase ist, die Prozesse der einzelnen Verbände aufzunehmen. 
+Wenn Interesse an der Implementation eines Programms besteht, das die gemeinsamen Anforderungen der beteiligten Verbände erfüllt, dann würde ich auf der Plattform GitHub eine Open Source Entwicklung starten, an der sich jeder potentielle Interessent auch beteiligen kann. Ich gehe außerdem davon aus, das das Projekt Schnittstellen zu Click-tt benötigt, die aktuell noch nicht existieren. 
+
+Ziel der ersten Projektphase ist, die Prozesse der einzelnen Verbände aufzunehmen und zu ermitteln in welchen Verbänden Interesse am Projekt existiert.
 * Entspricht das oben beschriebene Vorgehen auf Euren Verband? 
 * Wer vergibt bei Euch die Rasternummern? 
 * Habt Ihr andere Prozesse? 
@@ -57,4 +59,4 @@ Ziel der ersten Projektphase ist, die Prozesse der einzelnen Verbände aufzunehm
 * Ist für Euch eine Automatisierung der Rasternummer-Vergabe vorstellbar?
 * Wie sehen Eure Schemata aus? Verwendet Ihr das Schollmeyer-Raster oder ein eigenes?
 
-[Zur Umfrage](https://docs.google.com/forms/d/e/1FAIpQLSc1V_lh3ezIDtSfxzmnsQRGlPu_vFQYoUJkd5WSqosvf_JeyQ/viewform)
+[Hier geht es zur Umfrage](https://docs.google.com/forms/d/e/1FAIpQLSc1V_lh3ezIDtSfxzmnsQRGlPu_vFQYoUJkd5WSqosvf_JeyQ/viewform)
