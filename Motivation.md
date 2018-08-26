@@ -37,6 +37,22 @@ Unter den gegebenen Nebenbedingungen ist die Vergabe der Rasternummern nicht meh
 
 1) Rasternummern einer Klasse hängen gewöhnlich von Rasternummern anderer Klassen ab. Es entsteht ein Netz von Abhängigkeiten, dessen Struktur von der Zusammensetzung der Klassen und der Wünsche gewebt wird. Sollen Wünsche zwischen diesen Klassen harmonisiert werden, so wird eine Kommunikation zwischen den jeweiligen Terminplanerstellern notwendig. Üblicherweise werden verschiedene Klassen zuerst geplant und die resultierenden Nummern an die später planenden Klassen weiter gegeben.
 2) Wenn bei der Terminplanung einer Klasse bereits Rasternummern durch die Planung anderer Klassen fixiert sind, dann kann es passieren, dass mehrere Mannschaften dieselbe Rasternummer benötigen, damit die Wünsche erfüllt werden können. Da jede Rasternummer nur einmal vergeben werden kann, muss eine der Mannschaften mit einer suboptimalen Rasternummer auskommen. Meist gibt es jedoch Ausweich-Rasternummern, deren Vergabe zu nur wenigen Kollisionen führen. Eine solche Kollision bedeutet, dass in einer Halbrunde an einem Spieltag der Wunsch nicht erfüllt werden konnte. Da die Kollision sowohl in der Hinrunde als auch in der Rückrunde auftreten wird, müssen bei einer Kollision üblicherweise zwei Begegnungen separat terminiert werden um die Wünsche erfüllen zu können. Solche Probleme könnten jedoch vermieden werden, wenn die mögliche Kollision bei der vorherigen Vergabe der Rasternummern berücksichtigt worden wäre.
-3) Um Wechsel- oder Zusammen-Wünsche erfüllen zu können, gibt es in Abhängigkeit der Form der Raster Tabellen, mit deren Hilfe man 
-4) Idealerweise benutzen alle Unter-Regionen innerhalb einer Region dieselben Rahmenterminpläne. Es kann jedoch vorkommen, dass Unter-Regionen angepasste Rahmenterminpläne benötigen. 
-5) Ein ideales Vorgehen würde bedeuten, die Rasternummern nicht Klasse für Klasse sondern Verein für Verein vorzunehmen.
+3) Um Wechsel- oder Zusammen-Wünsche erfüllen zu können, gibt es idealerweise -je nach Raster- Tabellen, mit deren Hilfe man die korrekten Rasternummern ermitteln kann, die den Wunsch erfüllen. Es gibt dabei mehrere Tabellen je nach Klassenstärke der beteiligten Klassen und je nach Gleichheit oder Wechsel. Das Ermitteln der Rasternummer mit der richtigen Tabelle ist ein kritischer Prozess, denn nutzt man die falsche Tabelle, dann ergibt sich auch eine falsche Rasternummer, die im schlimmsten Fall, bei der Verwechselung von Gleichheit und Wechsel, statt den Wunsch zu erfüllen ihn in jedem Spiel nicht erfüllt.
+4) Idealerweise benutzen alle Unter-Regionen innerhalb einer Region dieselben Rahmenterminpläne. Es kann jedoch vorkommen, dass Unter-Regionen angepasste Rahmenterminpläne benötigen. In diesem Fall können die in 3) angesprochenen Tabellen nicht genutzt werden. Entweder müssen spezielle Tabellen erstellt werden oder man muss für jeden Wunsch jede mögliche Rasternummer Spieltag für Spieltag durchschauen.
+5) Das Heraussuchen aller Wünsche auf Basis der Terminmeldungen in Click-tt ist ein mühsamer Prozess. Jede einzelne Mannschaft muss kontrolliert werden und jeder Wunsch muss aus einem Report ermittelt werden, der die Terminmeldungen pro Verein und nicht pro Klasse enthält. Zudem müssen die Wünsche zu dem Mannschaften ermittelt werden, zu denen es bereits vergebene Rasternummern gibt und die neu vergebenen Rasternummern müssen an die Klassen weitergegeben werden, die bisher noch nicht geplant sind. Auch dies ist ein manueller und mühsamer Prozess.
+
+Ein ideales Vorgehen würde bedeuten, die Rasternummern nicht Klasse für Klasse sondern Verein für Verein zu ermitteln. Die Vergabe von Rasternummern könnte maschinell und für eine komplette Region erfolgen, so dass die komplizierten manuellen Prozesse automatisiert werden könnten. Nach der Vergabe der Rasternummern blieben dann, je nach Automatisierungsgrad noch folgende Prozesse zu erledigen:
+
+*) Eintragen der Rasternummern in Click-tt und damit Erzeugen des Terminplans
+*) Ermitteln von Ausweichterminen für Termine, die an Sperrterminen der Vereine/Mannschaften liegen
+
+Auch dies ist prinzipiell automatisierbar, kann aber wenn gewünscht noch im Zuständigkeitsbereich der Klassenleiter verbleiben. 
+
+Ziel der ersten Projektphase ist, die Prozesse der einzelnen Verbände aufzunehmen. 
+* Entspricht das oben beschriebene Vorgehen auf Euren Verband? 
+* Wer vergibt bei Euch die Rasternummern? 
+* Habt Ihr andere Prozesse? 
+* Wie sieht der zeitliche Ablauf aus? 
+* Gibt es bei Euch weitere Prozesse, die hier nicht beschrieben sind?
+* Ist für Euch eine Automatisierung der Rasternummer-Vergabe vorstellbar?
+* Wie sehen Eure Schemata aus? Verwendet Ihr das Schollmeyer-Raster oder ein eigenes?
